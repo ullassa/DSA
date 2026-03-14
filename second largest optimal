@@ -1,0 +1,15 @@
+class Solution {
+    public int secondLargestElement(int[] nums) {
+int large=nums[0];
+int selarge=-1;
+for(int i=1;i<nums.length;i++){
+    if(nums[i]>large){
+        selarge=large;
+        large=nums[i];
+    }else if(nums[i]<large && nums[i]>selarge){
+selarge=nums[i];
+    }
+}
+return selarge;
+    }
+}
